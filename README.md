@@ -5,6 +5,14 @@ For example:
 
 ![Helium Demo](docs/helium-demo.gif)
 
+Helium is being sponsored by
+[Byteful](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=helium_github_sponsorship).
+They supply ethical residential, mobile, ISP, and datacenter proxies, plus
+scraping and AI automation tools. Use code **HELIUM10** for 10% off
+residential proxies.
+
+[![Byteful logo](docs/sponsor-4.png)](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=helium_github_sponsorship)
+
 ## Installation
 
 To get started with Helium, you need Python 3 and Chrome or Firefox.
